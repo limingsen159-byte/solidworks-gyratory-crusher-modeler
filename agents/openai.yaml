@@ -1,0 +1,5 @@
+interface:
+  display_name: "SOLIDWORKS Gyratory Crusher Modeler"
+  short_description: "Control SOLIDWORKS 2022 to model gyratory crusher parts, assemblies, drawings, and exports."
+  icon: "🧱"
+  primary_color: "#6B7280"
